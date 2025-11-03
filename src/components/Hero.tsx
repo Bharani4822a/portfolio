@@ -1,9 +1,10 @@
 import { Button } from "@/components/ui/button";
 import { Mail, Github, Linkedin, Download } from "lucide-react";
+import profileImage from "@/assets/profile.jpg";
 
 const Hero = () => {
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-background via-background/95 to-primary/5">
+    <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-background via-background/95 to-primary/5">
       {/* Animated background elements */}
       <div className="absolute inset-0 overflow-hidden">
         <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-primary/10 rounded-full blur-3xl animate-float" />
@@ -16,10 +17,12 @@ const Hero = () => {
           <div className="inline-block animate-scale-in">
             <div className="relative w-40 h-40 mx-auto mb-6">
               <div className="absolute inset-0 bg-gradient-to-br from-primary to-accent rounded-full animate-glow" />
-              <div className="relative w-full h-full rounded-full border-4 border-card overflow-hidden bg-muted flex items-center justify-center">
-                <span className="text-6xl font-bold bg-gradient-to-br from-primary to-accent bg-clip-text text-transparent">
-                  BA
-                </span>
+              <div className="relative w-full h-full rounded-full border-4 border-card overflow-hidden bg-muted">
+                <img 
+                  src={profileImage} 
+                  alt="Bharanidharan.A" 
+                  className="w-full h-full object-cover"
+                />
               </div>
             </div>
           </div>

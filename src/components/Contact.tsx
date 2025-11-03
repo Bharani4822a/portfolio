@@ -27,7 +27,7 @@ const Contact = () => {
   ];
 
   return (
-    <section className="py-20 px-4 bg-gradient-to-b from-background to-background/50" id="contact">
+    <section id="contact" className="py-20 px-4 bg-gradient-to-b from-background to-background/50">
       <div className="container max-w-6xl mx-auto">
         <div className="text-center mb-16 space-y-4">
           <h2 className="text-4xl md:text-5xl font-bold">

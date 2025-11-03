@@ -9,19 +9,19 @@ const Contact = () => {
     {
       icon: Mail,
       label: "Email",
-      value: "bharani@example.com",
-      href: "mailto:bharani@example.com",
+      value: "bharani4822a@gmail.com",
+      href: "mailto:bharani4822a@gmail.com",
     },
     {
       icon: Phone,
       label: "Phone",
-      value: "+91 XXX XXX XXXX",
-      href: "tel:+91XXXXXXXXXX",
+      value: "+91 7010306163",
+      href: "tel:+917010306163",
     },
     {
       icon: MapPin,
       label: "Location",
-      value: "India",
+      value: "Salem, India",
       href: "#",
     },
   ];

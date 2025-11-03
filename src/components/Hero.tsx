@@ -28,14 +28,14 @@ const Hero = () => {
           <div className="space-y-4 animate-fade-in" style={{ animationDelay: "0.2s" }}>
             <h1 className="text-5xl md:text-7xl font-bold">
               <span className="bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent">
-                Bharanidharan A
+                Bharanidharan.A
               </span>
             </h1>
             <p className="text-2xl md:text-3xl text-muted-foreground font-light">
-              Web Developer
+              Front-End Developer | Cloud Computing | Docker Specialist
             </p>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-              Crafting beautiful, responsive, and user-friendly web experiences with modern technologies and creative solutions.
+              Passionate about React, cloud computing, and Docker. Building innovative projects with technical excellence and creativity.
             </p>
           </div>
 
@@ -60,27 +60,33 @@ const Hero = () => {
 
           {/* Social Links */}
           <div className="flex gap-4 justify-center animate-fade-in" style={{ animationDelay: "0.6s" }}>
-            <Button
-              variant="ghost"
-              size="icon"
-              className="hover:bg-primary/10 hover:text-primary transition-all duration-300 hover:scale-110"
-            >
-              <Github className="h-5 w-5" />
-            </Button>
-            <Button
-              variant="ghost"
-              size="icon"
-              className="hover:bg-primary/10 hover:text-primary transition-all duration-300 hover:scale-110"
-            >
-              <Linkedin className="h-5 w-5" />
-            </Button>
-            <Button
-              variant="ghost"
-              size="icon"
-              className="hover:bg-primary/10 hover:text-primary transition-all duration-300 hover:scale-110"
-            >
-              <Mail className="h-5 w-5" />
-            </Button>
+            <a href="https://github.com/Bharani4822a" target="_blank" rel="noopener noreferrer">
+              <Button
+                variant="ghost"
+                size="icon"
+                className="hover:bg-primary/10 hover:text-primary transition-all duration-300 hover:scale-110"
+              >
+                <Github className="h-5 w-5" />
+              </Button>
+            </a>
+            <a href="https://www.linkedin.com/in/bharanidharan-a-networking-engineer" target="_blank" rel="noopener noreferrer">
+              <Button
+                variant="ghost"
+                size="icon"
+                className="hover:bg-primary/10 hover:text-primary transition-all duration-300 hover:scale-110"
+              >
+                <Linkedin className="h-5 w-5" />
+              </Button>
+            </a>
+            <a href="mailto:bharani4822a@gmail.com">
+              <Button
+                variant="ghost"
+                size="icon"
+                className="hover:bg-primary/10 hover:text-primary transition-all duration-300 hover:scale-110"
+              >
+                <Mail className="h-5 w-5" />
+              </Button>
+            </a>
           </div>
         </div>
       </div>

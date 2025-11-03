@@ -4,18 +4,18 @@ import { Badge } from "@/components/ui/badge";
 const Skills = () => {
   const skillCategories = [
     {
-      category: "Frontend",
-      skills: ["HTML5", "CSS3", "JavaScript", "TypeScript", "React", "Tailwind CSS", "Responsive Design"],
+      category: "Frontend Development",
+      skills: ["HTML5", "CSS3", "React.js", "JavaScript", "Responsive Design"],
       color: "from-primary to-primary/70",
     },
     {
-      category: "Backend & Tools",
-      skills: ["Node.js", "Git", "RESTful APIs", "Vite", "npm", "VS Code"],
+      category: "Cloud & DevOps",
+      skills: ["Cloud Computing", "Docker", "Kubernetes", "CCNA Networking"],
       color: "from-accent to-accent/70",
     },
     {
-      category: "Design & UX",
-      skills: ["UI/UX Design", "Figma", "Responsive Layouts", "Animation", "Color Theory"],
+      category: "Programming & Tools",
+      skills: ["Python", "Java", "Git", "REST APIs", "Firebase", "Figma"],
       color: "from-secondary to-secondary/70",
     },
   ];

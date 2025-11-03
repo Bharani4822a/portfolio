@@ -43,16 +43,21 @@ const About = () => {
           <div className="space-y-6">
             <Card className="p-8 bg-gradient-to-br from-card to-card/50 border-primary/20 shadow-card hover:shadow-glow transition-all duration-500">
               <h3 className="text-2xl font-semibold mb-4 text-primary">
-                Hello! I'm Bharanidharan
+                Hello! I'm Bharanidharan.A
               </h3>
               <p className="text-muted-foreground leading-relaxed mb-4">
-                A dedicated web developer with a passion for crafting elegant solutions to complex problems. 
-                I specialize in building responsive, user-friendly websites and applications that make a difference.
+                A passionate front-end developer with expertise in React, cloud computing, and Docker, aiming to contribute to innovative projects by leveraging technical and leadership skills.
               </p>
-              <p className="text-muted-foreground leading-relaxed">
-                With expertise in modern web technologies, I bring ideas to life through clean code and 
-                innovative design. I believe in continuous learning and staying ahead of industry trends.
+              <p className="text-muted-foreground leading-relaxed mb-4">
+                Dedicated to delivering impactful results while fostering creativity and collaboration in a dynamic environment.
               </p>
+              <div className="space-y-2">
+                <p className="text-sm font-semibold text-primary">Education</p>
+                <p className="text-muted-foreground text-sm">
+                  <span className="font-medium">Bachelor of Engineering in Computer Science</span> (2022-2026)<br />
+                  Knowledge Institute of Technology, CGPA: 7.22
+                </p>
+              </div>
             </Card>
           </div>
 

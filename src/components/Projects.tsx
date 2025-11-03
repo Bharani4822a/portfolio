@@ -5,22 +5,28 @@ import { ExternalLink, Github } from "lucide-react";
 const Projects = () => {
   const projects = [
     {
-      title: "E-Commerce Platform",
-      description: "A full-featured online shopping platform with cart functionality, payment integration, and admin panel.",
-      tech: ["React", "Node.js", "MongoDB", "Stripe"],
+      title: "Mental Health Chatbot",
+      description: "AI-powered wellness assistant with mood tracking, journaling, CBT guidance, and empathetic conversational flow. Features sentiment-based recommendation engine with secure input handling.",
+      tech: ["Python", "Dialogflow", "GPT APIs", "Firebase", "REST APIs"],
       gradient: "from-primary/20 to-accent/20",
     },
     {
-      title: "Portfolio Website",
-      description: "A modern, responsive portfolio website with smooth animations and interactive elements.",
-      tech: ["React", "Tailwind CSS", "Framer Motion"],
+      title: "Matrimony Website",
+      description: "Professional freelance platform with comprehensive features including login/sign-in, profile creation, payment gateway integration, and advanced search functionality for finding potential matches.",
+      tech: ["React", "Firebase", "Payment Gateway", "REST APIs"],
       gradient: "from-accent/20 to-secondary/20",
     },
     {
-      title: "Task Management App",
-      description: "Collaborative task management tool with real-time updates and team features.",
-      tech: ["React", "Firebase", "TypeScript"],
+      title: "Hand Gesture Car",
+      description: "IoT project enabling car control via hand gestures using camera-based recognition. Designed for physically challenged users with Raspberry Pi and L298N motor driver integration.",
+      tech: ["Python", "Raspberry Pi", "Computer Vision", "L298N Driver"],
       gradient: "from-secondary/20 to-primary/20",
+    },
+    {
+      title: "Virtual Lab with Docker & WireGuard",
+      description: "Network management solution featuring virtual lab using Docker containerization with fixed IPs. Configured secure VPN using WireGuard with NAT routing for enhanced security.",
+      tech: ["Docker", "WireGuard", "Networking", "VPN"],
+      gradient: "from-primary/20 to-secondary/20",
     },
   ];
 

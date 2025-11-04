@@ -18,11 +18,12 @@ const Hero = () => {
       </div>
 
       <div className="container relative py-20">
-        {/* Grid layout for left image and right text */}
-        <div className="grid md:grid-cols-2 items-center">
-          {/* Left Side: Profile Image */}
-          <div className="flex md:justify-center pr-20 md:pr-20 px-3">
-            <div className="relative w-72 h-72 md:w-80 md:h-80">
+        {/* Stack on mobile, side-by-side on larger screens */}
+        <div className="grid grid-cols-1 md:grid-cols-2 items-center gap-10">
+          
+          {/* Profile Image */}
+          <div className="flex justify-center md:justify-center">
+            <div className="relative w-56 h-56 sm:w-64 sm:h-64 md:w-80 md:h-80">
               <div className="absolute inset-0 bg-gradient-to-br from-primary to-accent rounded-full animate-glow" />
               <div className="relative w-full h-full rounded-full border-4 border-card overflow-hidden bg-muted shadow-lg">
                 <img
@@ -34,28 +35,25 @@ const Hero = () => {
             </div>
           </div>
 
-          {/* Right Side: Text and Buttons */}
-          <div className="space-y-6 text-center md:text-left">
-            <div className="space-y-4 animate-fade-in" style={{ animationDelay: "0.2s" }}>
-              <h1 className="text-5xl md:text-6xl font-bold">
+          {/* Text Section */}
+          <div className="space-y-6 text-center md:text-left px-4 md:px-0">
+            <div className="space-y-4 animate-fade-in">
+              <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold">
                 <span className="bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent">
                   Bharanidharan A
                 </span>
               </h1>
-              <p className="text-2xl md:text-3xl text-muted-foreground font-light">
+              <p className="text-xl sm:text-2xl md:text-3xl text-muted-foreground font-light">
                 Front-End Developer | Cloud Computing | Docker Specialist
               </p>
-              <p className="text-lg text-muted-foreground leading-relaxed max-w-xl">
+              <p className="text-base sm:text-lg text-muted-foreground leading-relaxed max-w-xl mx-auto md:mx-0">
                 Passionate about React, cloud computing, and Docker. Building innovative
                 projects with technical excellence and creativity.
               </p>
             </div>
 
             {/* Buttons */}
-            <div
-              className="flex flex-wrap gap-4 justify-center md:justify-start animate-fade-in"
-              style={{ animationDelay: "0.4s" }}
-            >
+            <div className="flex flex-wrap gap-4 justify-center md:justify-start">
               <Button
                 size="lg"
                 className="bg-gradient-to-r from-primary to-accent hover:shadow-glow transition-all duration-300 hover:scale-105"
@@ -67,7 +65,6 @@ const Hero = () => {
                 </a>
               </Button>
 
-              {/* Download Resume Button */}
               <Button
                 size="lg"
                 variant="outline"
@@ -87,16 +84,9 @@ const Hero = () => {
             </div>
 
             {/* Social Links */}
-            <div
-              className="flex gap-4 justify-center md:justify-start animate-fade-in"
-              style={{ animationDelay: "0.6s" }}
-            >
+            <div className="flex gap-4 justify-center md:justify-start">
               <a href="https://github.com/Bharani4822a" target="_blank" rel="noopener noreferrer">
-                <Button
-                  variant="ghost"
-                  size="icon"
-                  className="hover:bg-primary/10 hover:text-primary transition-all duration-300 hover:scale-110"
-                >
+                <Button variant="ghost" size="icon" className="hover:bg-primary/10 hover:text-primary transition-all duration-300 hover:scale-110">
                   <Github className="h-5 w-5" />
                 </Button>
               </a>
@@ -105,20 +95,12 @@ const Hero = () => {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <Button
-                  variant="ghost"
-                  size="icon"
-                  className="hover:bg-primary/10 hover:text-primary transition-all duration-300 hover:scale-110"
-                >
+                <Button variant="ghost" size="icon" className="hover:bg-primary/10 hover:text-primary transition-all duration-300 hover:scale-110">
                   <Linkedin className="h-5 w-5" />
                 </Button>
               </a>
               <a href="mailto:bharani4822a@gmail.com">
-                <Button
-                  variant="ghost"
-                  size="icon"
-                  className="hover:bg-primary/10 hover:text-primary transition-all duration-300 hover:scale-110"
-                >
+                <Button variant="ghost" size="icon" className="hover:bg-primary/10 hover:text-primary transition-all duration-300 hover:scale-110">
                   <Mail className="h-5 w-5" />
                 </Button>
               </a>

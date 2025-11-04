@@ -41,7 +41,7 @@ const Experience = () => {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-6">
+        <div className="grid py-10 md:grid-cols-2 gap-6">
           {experiences.map((exp, index) => (
             <Card
               key={index}
@@ -52,7 +52,7 @@ const Experience = () => {
                 <div className="absolute inset-0 bg-grid-pattern opacity-10" />
                 <Briefcase className="h-16 w-16 text-foreground/20 group-hover:scale-110 transition-transform" />
               </div>
-              <div className="p-6 space-y-4">
+              <div className="p-8 space-y-6">
                 <div>
                   <h3 className="text-xl font-bold group-hover:text-primary transition-colors mb-2">
                     {exp.role}

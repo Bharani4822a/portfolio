@@ -14,15 +14,24 @@ const Skills = () => {
       color: "from-accent to-accent/70",
     },
     {
-      category: "Programming & Tools",
-      skills: ["Python", "Java", "Git", "REST APIs", "Firebase", "Figma"],
+      category: "Programming Languages",
+      skills: ["Python", "Java"],
       color: "from-secondary to-secondary/70",
+    },
+    {
+      category: "Tools & Platforms",
+      skills: ["Git", "REST APIs", "Firebase", "Figma","n8n"],
+      color: "from-pink-500 to-purple-500",
     },
   ];
 
   return (
-    <section id="skills" className="py-20 px-4 bg-gradient-to-b from-background to-background/50">
+    <section
+      id="skills"
+      className="py-20 px-4 bg-gradient-to-b from-background to-background/50"
+    >
       <div className="container max-w-6xl mx-auto">
+        {/* Header Section */}
         <div className="text-center mb-16 space-y-4">
           <h2 className="text-4xl md:text-5xl font-bold">
             <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
@@ -34,7 +43,8 @@ const Skills = () => {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-6">
+        {/* Skill Cards */}
+        <div className="grid md:grid-cols-3 sm:grid-cols-2 gap-10">
           {skillCategories.map((category, index) => (
             <Card
               key={index}
@@ -42,11 +52,16 @@ const Skills = () => {
               style={{ animationDelay: `${index * 0.15}s` }}
             >
               <div className="mb-6">
-                <div className={`inline-block px-4 py-2 rounded-full bg-gradient-to-r ${category.color} mb-4 group-hover:scale-105 transition-transform`}>
-                  <h3 className="text-lg font-bold text-background">{category.category}</h3>
+                <div
+                  className={`inline-block px-4 py-2 rounded-full bg-gradient-to-r ${category.color} mb-4 group-hover:scale-105 transition-transform`}
+                >
+                  <h3 className="text-lg font-bold text-background">
+                    {category.category}
+                  </h3>
                 </div>
               </div>
-              <div className="flex flex-wrap gap-2">
+
+              <div className="flex flex-wrap gap-4">
                 {category.skills.map((skill, skillIndex) => (
                   <Badge
                     key={skillIndex}

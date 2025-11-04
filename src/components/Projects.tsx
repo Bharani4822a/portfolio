@@ -23,7 +23,7 @@ const Projects = () => {
       gradient: "from-secondary/20 to-primary/20",
     },
     {
-      title: "Virtual Lab with Docker & WireGuard",
+      title: "Virtual Lab with Docker",
       description: "Network management solution featuring virtual lab using Docker containerization with fixed IPs. Configured secure VPN using WireGuard with NAT routing for enhanced security.",
       tech: ["Docker", "WireGuard", "Networking", "VPN"],
       gradient: "from-primary/20 to-secondary/20",
@@ -44,7 +44,7 @@ const Projects = () => {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid md:grid-cols-2 lg:grid-cols-2 gap-10">
           {projects.map((project, index) => (
             <Card
               key={index}
@@ -75,14 +75,14 @@ const Projects = () => {
                   ))}
                 </div>
                 <div className="flex gap-2 pt-4">
-                  <Button
+                  {/* <Button
                     size="sm"
                     variant="outline"
                     className="flex-1 border-primary/50 hover:bg-primary/10 hover:border-primary"
                   >
                     <ExternalLink className="mr-2 h-4 w-4" />
                     Demo
-                  </Button>
+                  </Button> */}
                   <Button
                     size="sm"
                     variant="outline"

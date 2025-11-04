@@ -10,33 +10,52 @@ const Footer = () => {
         <div className="flex flex-col items-center space-y-6">
           {/* Social Links */}
           <div className="flex gap-4">
-            <Button
-              variant="ghost"
-              size="icon"
-              className="hover:bg-primary/10 hover:text-primary transition-all duration-300 hover:scale-110"
+            {/* GitHub */}
+            <a
+              href="https://github.com/Bharani4822a"
+              target="_blank"
+              rel="noopener noreferrer"
             >
-              <Github className="h-5 w-5" />
-            </Button>
-            <Button
-              variant="ghost"
-              size="icon"
-              className="hover:bg-primary/10 hover:text-primary transition-all duration-300 hover:scale-110"
+              <Button
+                variant="ghost"
+                size="icon"
+                className="hover:bg-primary/10 hover:text-primary transition-all duration-300 hover:scale-110"
+              >
+                <Github className="h-5 w-5" />
+              </Button>
+            </a>
+
+            {/* LinkedIn */}
+            <a
+              href="https://www.linkedin.com/in/bharanidharan-a-networking-engineer"
+              target="_blank"
+              rel="noopener noreferrer"
             >
-              <Linkedin className="h-5 w-5" />
-            </Button>
-            <Button
-              variant="ghost"
-              size="icon"
-              className="hover:bg-primary/10 hover:text-primary transition-all duration-300 hover:scale-110"
-            >
-              <Mail className="h-5 w-5" />
-            </Button>
+              <Button
+                variant="ghost"
+                size="icon"
+                className="hover:bg-primary/10 hover:text-primary transition-all duration-300 hover:scale-110"
+              >
+                <Linkedin className="h-5 w-5" />
+              </Button>
+            </a>
+
+            {/* Email */}
+            <a href="mailto:bharani4822a@gmail.com">
+              <Button
+                variant="ghost"
+                size="icon"
+                className="hover:bg-primary/10 hover:text-primary transition-all duration-300 hover:scale-110"
+              >
+                <Mail className="h-5 w-5" />
+              </Button>
+            </a>
           </div>
 
           {/* Copyright */}
           <div className="text-center space-y-2">
             <p className="text-muted-foreground flex items-center gap-2 justify-center">
-              Made with <Heart className="h-4 w-4 text-primary fill-primary" /> by Bharanidharan A
+              Made with by Bharanidharan A
             </p>
             <p className="text-sm text-muted-foreground">
               © {currentYear} All rights reserved.
